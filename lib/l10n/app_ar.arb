@@ -1,0 +1,817 @@
+{
+  "@@locale": "ar",
+  "appName": "دفتر العمل",
+  "@appName": {
+    "description": "اسم التطبيق"
+  },
+  "appTitle": "دفتر العمل",
+  "@appTitle": {
+    "description": "عنوان التطبيق"
+  },
+  "ledgerTitle": "دفتر الأستاذ",
+  "@ledgerTitle": {
+    "description": "عنوان شاشة دفتر الأستاذ"
+  },
+  "ledgerEmpty": "لا توجد معاملات بعد",
+  "@ledgerEmpty": {
+    "description": "رسالة دفتر الأستاذ الفارغ"
+  },
+  "ledgerNoProfile": "لا يوجد ملف نشط",
+  "@ledgerNoProfile": {
+    "description": "رسالة عدم وجود ملف نشط"
+  },
+  "ledgerLoadError": "تعذر تحميل دفتر الأستاذ",
+  "@ledgerLoadError": {
+    "description": "رسالة خطأ تحميل دفتر الأستاذ"
+  },
+  "ledgerSummaryTitle": "الإجماليات",
+  "@ledgerSummaryTitle": {
+    "description": "عنوان ملخص دفتر الأستاذ"
+  },
+  "ledgerEarnings": "الإيرادات",
+  "@ledgerEarnings": {
+    "description": "تسمية الإيرادات"
+  },
+  "ledgerDeductions": "الخصومات",
+  "@ledgerDeductions": {
+    "description": "تسمية الخصومات"
+  },
+  "ledgerNetBalance": "الصافي",
+  "@ledgerNetBalance": {
+    "description": "تسمية الرصيد الصافي"
+  },
+  "ledgerRunningBalance": "الرصيد التراكمي",
+  "@ledgerRunningBalance": {
+    "description": "تسمية الرصيد التراكمي"
+  },
+  "ledgerDebtAlertTitle": "تنبيه دين",
+  "@ledgerDebtAlertTitle": {
+    "description": "عنوان تنبيه الدين"
+  },
+  "ledgerDebtAlertMessage": "الرصيد الصافي بالسالب في:",
+  "@ledgerDebtAlertMessage": {
+    "description": "رسالة تنبيه الدين"
+  },
+  "dashboardTitle": "اللوحة",
+  "@dashboardTitle": {
+    "description": "عنوان شاشة اللوحة"
+  },
+  "dashboardMonthLabel": "هذا الشهر",
+  "@dashboardMonthLabel": {
+    "description": "تسمية الشهر الحالي في اللوحة"
+  },
+  "dashboardTotalHours": "إجمالي الساعات",
+  "@dashboardTotalHours": {
+    "description": "تسمية إجمالي الساعات في اللوحة"
+  },
+  "dashboardOvertimeHours": "ساعات إضافية",
+  "@dashboardOvertimeHours": {
+    "description": "تسمية الساعات الإضافية في اللوحة"
+  },
+  "dashboardEarningsTrendTitle": "اتجاه الإيرادات",
+  "@dashboardEarningsTrendTitle": {
+    "description": "عنوان اتجاه الإيرادات في اللوحة"
+  },
+  "dashboardAttendanceBreakdownTitle": "تفصيل الحضور",
+  "@dashboardAttendanceBreakdownTitle": {
+    "description": "عنوان تفصيل الحضور في اللوحة"
+  },
+  "dashboardExpenseBreakdownTitle": "فئات المصروفات",
+  "@dashboardExpenseBreakdownTitle": {
+    "description": "عنوان فئات المصروفات في اللوحة"
+  },
+  "dashboardRecentTransactionsTitle": "أحدث المعاملات",
+  "@dashboardRecentTransactionsTitle": {
+    "description": "عنوان أحدث المعاملات في اللوحة"
+  },
+  "dashboardNoRecentTransactions": "لا توجد معاملات خلال آخر 7 أيام",
+  "@dashboardNoRecentTransactions": {
+    "description": "رسالة عدم وجود معاملات حديثة"
+  },
+  "dashboardNoData": "لا توجد بيانات بعد",
+  "@dashboardNoData": {
+    "description": "رسالة عدم وجود بيانات للرسوم"
+  },
+  "dashboardLoadError": "تعذر تحميل اللوحة",
+  "@dashboardLoadError": {
+    "description": "رسالة خطأ تحميل اللوحة"
+  },
+  "dashboardNoProfile": "لا يوجد ملف نشط",
+  "@dashboardNoProfile": {
+    "description": "رسالة عدم وجود ملف نشط في اللوحة"
+  },
+  "dashboardMissingEntriesTitle": "إدخالات مفقودة",
+  "@dashboardMissingEntriesTitle": {
+    "description": "عنوان الإدخالات المفقودة"
+  },
+  "dashboardMissingEntriesMessage": "لا يوجد تسجيل حضور خلال آخر يومين",
+  "@dashboardMissingEntriesMessage": {
+    "description": "رسالة الإدخالات المفقودة"
+  },
+  "attendanceTypeFullTime": "دوام كامل",
+  "@attendanceTypeFullTime": {
+    "description": "تسمية الحضور لدوام كامل"
+  },
+  "attendanceTypeHalfDay": "نصف يوم",
+  "@attendanceTypeHalfDay": {
+    "description": "تسمية الحضور لنصف يوم"
+  },
+  "attendanceTypeFreelance": "عمل حر",
+  "@attendanceTypeFreelance": {
+    "description": "تسمية الحضور للعمل الحر"
+  },
+  "attendanceTypeField": "ميداني",
+  "@attendanceTypeField": {
+    "description": "تسمية الحضور للعمل الميداني"
+  },
+  "attendanceTypeVacation": "إجازة",
+  "@attendanceTypeVacation": {
+    "description": "تسمية الحضور للإجازة"
+  },
+  "attendanceTypeSick": "مرضي",
+  "@attendanceTypeSick": {
+    "description": "تسمية الحضور للمرضي"
+  },
+  "attendanceTypeAbsent": "غياب",
+  "@attendanceTypeAbsent": {
+    "description": "تسمية الحضور للغياب"
+  },
+  "transactionTypeSalary": "راتب",
+  "@transactionTypeSalary": {
+    "description": "تسمية نوع المعاملة للراتب"
+  },
+  "transactionTypeAdvance": "سلفة",
+  "@transactionTypeAdvance": {
+    "description": "تسمية نوع المعاملة للسلفة"
+  },
+  "transactionTypeBonus": "مكافأة",
+  "@transactionTypeBonus": {
+    "description": "تسمية نوع المعاملة للمكافأة"
+  },
+  "transactionTypeTransport": "مواصلات",
+  "@transactionTypeTransport": {
+    "description": "تسمية نوع المعاملة للمواصلات"
+  },
+  "transactionTypeDeduction": "خصم",
+  "@transactionTypeDeduction": {
+    "description": "تسمية نوع المعاملة للخصم"
+  },
+  "transactionTypeCustom": "مخصص",
+  "@transactionTypeCustom": {
+    "description": "تسمية نوع المعاملة للمخصص"
+  },
+  "notificationChannelRemindersName": "تذكيرات",
+  "@notificationChannelRemindersName": {
+    "description": "اسم قناة الإشعارات للتذكيرات"
+  },
+  "notificationChannelRemindersDescription": "تذكيرات الحضور والمالية",
+  "@notificationChannelRemindersDescription": {
+    "description": "وصف قناة الإشعارات للتذكيرات"
+  },
+  "notificationAttendanceTitle": "تذكير الحضور",
+  "@notificationAttendanceTitle": {
+    "description": "عنوان إشعار تذكير الحضور"
+  },
+  "notificationAttendanceBody": "أضف حضور اليوم.",
+  "@notificationAttendanceBody": {
+    "description": "نص إشعار تذكير الحضور"
+  },
+  "notificationSalaryTitle": "تذكير الراتب",
+  "@notificationSalaryTitle": {
+    "description": "عنوان إشعار تذكير الراتب"
+  },
+  "notificationSalaryBody": "سجّل دفع راتب هذا الشهر.",
+  "@notificationSalaryBody": {
+    "description": "نص إشعار تذكير الراتب"
+  },
+  "notificationDebtTitle": "تنبيه دين",
+  "@notificationDebtTitle": {
+    "description": "عنوان إشعار تنبيه الدين"
+  },
+  "notificationDebtBody": "الرصيد الصافي بالسالب هذا الشهر.",
+  "@notificationDebtBody": {
+    "description": "نص إشعار تنبيه الدين"
+  },
+  "notificationMissingEntriesTitle": "حضور مفقود",
+  "@notificationMissingEntriesTitle": {
+    "description": "عنوان إشعار الحضور المفقود"
+  },
+  "notificationMissingEntriesBody": "لا يوجد تسجيل حضور خلال آخر يومين.",
+  "@notificationMissingEntriesBody": {
+    "description": "نص إشعار الحضور المفقود"
+  },
+  "notificationActionAddAttendance": "إضافة حضور اليوم",
+  "@notificationActionAddAttendance": {
+    "description": "نص إجراء الإشعار لإضافة الحضور"
+  },
+  "quickAddAttendanceTitle": "حضور اليوم",
+  "@quickAddAttendanceTitle": {
+    "description": "عنوان شاشة إضافة الحضور السريعة"
+  },
+  "quickAddAttendanceSubtitle": "اختر نوع الحضور.",
+  "@quickAddAttendanceSubtitle": {
+    "description": "نص توضيحي لشاشة إضافة الحضور السريعة"
+  },
+  "quickAddAttendanceNoProfile": "لا يوجد ملف نشط",
+  "@quickAddAttendanceNoProfile": {
+    "description": "رسالة عدم وجود ملف نشط"
+  },
+  "quickAddAttendanceSaved": "تمت إضافة حضور اليوم",
+  "@quickAddAttendanceSaved": {
+    "description": "رسالة نجاح إضافة الحضور"
+  },
+  "quickAddAttendanceAlreadyExists": "تم تسجيل الحضور لهذا اليوم بالفعل",
+  "@quickAddAttendanceAlreadyExists": {
+    "description": "رسالة عندما يكون الحضور مسجلاً مسبقًا"
+  },
+  "quickAddAttendanceLoadError": "تعذر تحميل الحضور",
+  "@quickAddAttendanceLoadError": {
+    "description": "رسالة فشل تحميل شاشة إضافة الحضور"
+  },
+  "quickAddAttendanceActionFailed": "تعذر إضافة الحضور",
+  "@quickAddAttendanceActionFailed": {
+    "description": "رسالة فشل إضافة الحضور"
+  },
+  "masterPinSetupTitle": "تعيين رمز رئيسي",
+  "@masterPinSetupTitle": {
+    "description": "عنوان إعداد الرمز الرئيسي"
+  },
+  "masterPinSetupSubtitle": "أنشئ رمزًا رئيسيًا لفتح الملفات.",
+  "@masterPinSetupSubtitle": {
+    "description": "نص توضيحي لإعداد الرمز الرئيسي"
+  },
+  "masterPinUnlockTitle": "فتح",
+  "@masterPinUnlockTitle": {
+    "description": "عنوان فتح الرمز الرئيسي"
+  },
+  "masterPinUnlockSubtitle": "أدخل الرمز الرئيسي للمتابعة.",
+  "@masterPinUnlockSubtitle": {
+    "description": "نص توضيحي لفتح الرمز الرئيسي"
+  },
+  "pinLabel": "الرمز",
+  "@pinLabel": {
+    "description": "تسمية حقل الرمز"
+  },
+  "pinConfirmLabel": "تأكيد الرمز",
+  "@pinConfirmLabel": {
+    "description": "تسمية تأكيد الرمز"
+  },
+  "pinInvalid": "الرمز يجب أن يكون 4-6 أرقام",
+  "@pinInvalid": {
+    "description": "رسالة خطأ لرمز غير صالح"
+  },
+  "pinMismatch": "الرمزان غير متطابقين",
+  "@pinMismatch": {
+    "description": "رسالة خطأ لعدم تطابق الرموز"
+  },
+  "pinLocked": "تم قفل الرمز. حاول لاحقًا.",
+  "@pinLocked": {
+    "description": "رسالة عند قفل الرمز"
+  },
+  "pinLockedWithTime": "تم قفل الرمز. حاول بعد {seconds}ث.",
+  "@pinLockedWithTime": {
+    "description": "رسالة قفل الرمز مع الوقت المتبقي",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "pinVerifyFailed": "تعذر التحقق من الرمز",
+  "@pinVerifyFailed": {
+    "description": "رسالة عند فشل التحقق من الرمز"
+  },
+  "pinSaveFailed": "تعذر حفظ الرمز",
+  "@pinSaveFailed": {
+    "description": "رسالة عند فشل حفظ الرمز"
+  },
+  "masterPinSaved": "تم حفظ الرمز الرئيسي",
+  "@masterPinSaved": {
+    "description": "رسالة بعد حفظ الرمز الرئيسي"
+  },
+  "continueLabel": "متابعة",
+  "@continueLabel": {
+    "description": "تسمية زر المتابعة"
+  },
+  "unlockLabel": "فتح",
+  "@unlockLabel": {
+    "description": "تسمية زر الفتح"
+  },
+  "profileListTitle": "الملفات",
+  "@profileListTitle": {
+    "description": "عنوان قائمة الملفات"
+  },
+  "profileListEmpty": "لا توجد ملفات بعد",
+  "@profileListEmpty": {
+    "description": "رسالة عدم وجود ملفات"
+  },
+  "profileListLoadError": "تعذر تحميل الملفات",
+  "@profileListLoadError": {
+    "description": "رسالة خطأ تحميل الملفات"
+  },
+  "profileActiveLabel": "نشط",
+  "@profileActiveLabel": {
+    "description": "تسمية الملف النشط"
+  },
+  "profileCreateTitle": "إنشاء ملف",
+  "@profileCreateTitle": {
+    "description": "عنوان إنشاء الملف"
+  },
+  "profileCreateAction": "إنشاء ملف",
+  "@profileCreateAction": {
+    "description": "زر إنشاء الملف"
+  },
+  "profileNameLabel": "الاسم الكامل",
+  "@profileNameLabel": {
+    "description": "تسمية الاسم الكامل"
+  },
+  "profileNameInvalid": "الاسم مطلوب",
+  "@profileNameInvalid": {
+    "description": "رسالة خطأ للاسم"
+  },
+  "profilePinLabel": "رمز الملف",
+  "@profilePinLabel": {
+    "description": "تسمية رمز الملف"
+  },
+  "profilePinConfirmLabel": "تأكيد رمز الملف",
+  "@profilePinConfirmLabel": {
+    "description": "تسمية تأكيد رمز الملف"
+  },
+  "profileBiometricLabel": "تفعيل البصمة",
+  "@profileBiometricLabel": {
+    "description": "تسمية تفعيل البصمة"
+  },
+  "profileCreateSuccess": "تم إنشاء الملف",
+  "@profileCreateSuccess": {
+    "description": "رسالة نجاح إنشاء الملف"
+  },
+  "profileCreateFailed": "تعذر إنشاء الملف",
+  "@profileCreateFailed": {
+    "description": "رسالة فشل إنشاء الملف"
+  },
+  "biometricNotSupported": "البصمة غير مدعومة على هذا الجهاز",
+  "@biometricNotSupported": {
+    "description": "رسالة عند عدم دعم البصمة"
+  },
+  "biometricNotEnrolled": "لا توجد بصمات مسجلة",
+  "@biometricNotEnrolled": {
+    "description": "رسالة عند عدم وجود بصمات مسجلة"
+  },
+  "biometricAuthFailed": "فشل التحقق بالبصمة",
+  "@biometricAuthFailed": {
+    "description": "رسالة عند فشل البصمة"
+  },
+  "biometricPromptReason": "أكد لتفعيل فتح البصمة.",
+  "@biometricPromptReason": {
+    "description": "سبب طلب البصمة"
+  },
+  "attendanceCalendarTitle": "الحضور",
+  "@attendanceCalendarTitle": {
+    "description": "عنوان تقويم الحضور"
+  },
+  "attendanceNoProfile": "لا يوجد ملف نشط",
+  "@attendanceNoProfile": {
+    "description": "رسالة عدم وجود ملف نشط"
+  },
+  "attendanceLoadError": "تعذر تحميل الحضور",
+  "@attendanceLoadError": {
+    "description": "رسالة خطأ تحميل الحضور"
+  },
+  "previousMonthLabel": "الشهر السابق",
+  "@previousMonthLabel": {
+    "description": "تلميح زر الشهر السابق"
+  },
+  "nextMonthLabel": "الشهر التالي",
+  "@nextMonthLabel": {
+    "description": "تلميح زر الشهر التالي"
+  },
+  "attendanceDayTitle": "تفاصيل اليوم",
+  "@attendanceDayTitle": {
+    "description": "عنوان شاشة تفاصيل الحضور"
+  },
+  "attendanceTypeLabel": "نوع الحضور",
+  "@attendanceTypeLabel": {
+    "description": "تسمية نوع الحضور"
+  },
+  "attendanceNotesLabel": "ملاحظات",
+  "@attendanceNotesLabel": {
+    "description": "تسمية ملاحظات الحضور"
+  },
+  "attendanceNotesSave": "حفظ الملاحظات",
+  "@attendanceNotesSave": {
+    "description": "زر حفظ الملاحظات"
+  },
+  "attendanceNotesSaved": "تم حفظ الملاحظات",
+  "@attendanceNotesSaved": {
+    "description": "رسالة حفظ الملاحظات"
+  },
+  "attendanceNotesSaveFailed": "تعذر حفظ الملاحظات",
+  "@attendanceNotesSaveFailed": {
+    "description": "رسالة فشل حفظ الملاحظات"
+  },
+  "attendanceSelectTypeFirst": "اختر نوع الحضور أولاً",
+  "@attendanceSelectTypeFirst": {
+    "description": "رسالة اختيار نوع الحضور"
+  },
+  "attendanceShiftsTitle": "الورديات",
+  "@attendanceShiftsTitle": {
+    "description": "عنوان الورديات"
+  },
+  "attendanceAddShift": "إضافة وردية",
+  "@attendanceAddShift": {
+    "description": "زر إضافة وردية"
+  },
+  "attendanceNoShifts": "لا توجد ورديات بعد",
+  "@attendanceNoShifts": {
+    "description": "رسالة عدم وجود ورديات"
+  },
+  "attendanceShiftLoadError": "تعذر تحميل الورديات",
+  "@attendanceShiftLoadError": {
+    "description": "رسالة خطأ تحميل الورديات"
+  },
+  "attendanceSaveFailed": "تعذر حفظ الحضور",
+  "@attendanceSaveFailed": {
+    "description": "رسالة فشل حفظ الحضور"
+  },
+  "attendanceShiftLimitReached": "تم الوصول للحد الأقصى للورديات",
+  "@attendanceShiftLimitReached": {
+    "description": "رسالة حد الورديات"
+  },
+  "attendanceShiftStart": "بداية الوردية",
+  "@attendanceShiftStart": {
+    "description": "تسمية اختيار بداية الوردية"
+  },
+  "attendanceShiftEnd": "نهاية الوردية",
+  "@attendanceShiftEnd": {
+    "description": "تسمية اختيار نهاية الوردية"
+  },
+  "attendanceShiftBreak": "الاستراحة",
+  "@attendanceShiftBreak": {
+    "description": "تسمية الاستراحة"
+  },
+  "attendanceShiftBreakMinutesLabel": "دقائق الاستراحة غير المدفوعة",
+  "@attendanceShiftBreakMinutesLabel": {
+    "description": "تسمية دقائق الاستراحة غير المدفوعة"
+  },
+  "attendanceBreakPaidLabel": "استراحة غداء مدفوعة",
+  "@attendanceBreakPaidLabel": {
+    "description": "تسمية تفعيل الاستراحة المدفوعة"
+  },
+  "attendanceBreakPaidHint": "الاستراحة المدفوعة تُحتسب ضمن الساعات",
+  "@attendanceBreakPaidHint": {
+    "description": "توضيح الاستراحة المدفوعة"
+  },
+  "attendanceShiftAdded": "تمت إضافة الوردية",
+  "@attendanceShiftAdded": {
+    "description": "رسالة إضافة وردية"
+  },
+  "attendanceShiftAddFailed": "تعذر إضافة الوردية",
+  "@attendanceShiftAddFailed": {
+    "description": "رسالة فشل إضافة وردية"
+  },
+  "attendanceShiftDelete": "حذف الوردية",
+  "@attendanceShiftDelete": {
+    "description": "تلميح حذف الوردية"
+  },
+  "attendanceShiftDeleteFailed": "تعذر حذف الوردية",
+  "@attendanceShiftDeleteFailed": {
+    "description": "رسالة فشل حذف الوردية"
+  },
+  "attendanceShiftBreakValue": "استراحة غير مدفوعة: {minutes} د",
+  "@attendanceShiftBreakValue": {
+    "description": "نص دقائق الاستراحة غير المدفوعة",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "cancelLabel": "إلغاء",
+  "@cancelLabel": {
+    "description": "زر الإلغاء"
+  },
+  "saveLabel": "حفظ",
+  "@saveLabel": {
+    "description": "زر الحفظ"
+  },
+  "settingsTitle": "الإعدادات",
+  "@settingsTitle": {
+    "description": "عنوان شاشة الإعدادات"
+  },
+  "settingsLanguage": "اللغة",
+  "@settingsLanguage": {
+    "description": "قسم اللغة في الإعدادات"
+  },
+  "settingsLanguageArabic": "العربية",
+  "@settingsLanguageArabic": {
+    "description": "خيار اللغة العربية"
+  },
+  "settingsLanguageEnglish": "الإنجليزية",
+  "@settingsLanguageEnglish": {
+    "description": "خيار اللغة الإنجليزية"
+  },
+  "settingsTheme": "المظهر",
+  "@settingsTheme": {
+    "description": "قسم المظهر في الإعدادات"
+  },
+  "settingsThemeLight": "فاتح",
+  "@settingsThemeLight": {
+    "description": "خيار المظهر الفاتح"
+  },
+  "settingsThemeDark": "داكن",
+  "@settingsThemeDark": {
+    "description": "خيار المظهر الداكن"
+  },
+  "settingsThemeSystem": "النظام",
+  "@settingsThemeSystem": {
+    "description": "خيار مظهر النظام الافتراضي"
+  },
+  "settingsSecurity": "الأمان",
+  "@settingsSecurity": {
+    "description": "قسم الأمان في الإعدادات"
+  },
+  "settingsChangePin": "تغيير الرمز",
+  "@settingsChangePin": {
+    "description": "زر تغيير الرمز"
+  },
+  "settingsBiometric": "فتح بالبصمة",
+  "@settingsBiometric": {
+    "description": "تفعيل فتح البصمة"
+  },
+  "settingsAutoLock": "مؤقت القفل التلقائي (دقائق)",
+  "@settingsAutoLock": {
+    "description": "إعداد مؤقت القفل التلقائي"
+  },
+  "settingsNotifications": "الإشعارات",
+  "@settingsNotifications": {
+    "description": "قسم الإشعارات في الإعدادات"
+  },
+  "settingsAttendanceReminder": "تذكير الحضور",
+  "@settingsAttendanceReminder": {
+    "description": "تفعيل تذكير الحضور"
+  },
+  "settingsSalaryReminder": "تذكير الراتب",
+  "@settingsSalaryReminder": {
+    "description": "تفعيل تذكير الراتب"
+  },
+  "settingsDebtAlert": "تنبيه الدين",
+  "@settingsDebtAlert": {
+    "description": "تفعيل تنبيه الدين"
+  },
+  "settingsMissingEntriesAlert": "تنبيه الإدخالات المفقودة",
+  "@settingsMissingEntriesAlert": {
+    "description": "تفعيل تنبيه الإدخالات المفقودة"
+  },
+  "settingsDefaults": "الإعدادات الافتراضية",
+  "@settingsDefaults": {
+    "description": "قسم القيم الافتراضية"
+  },
+  "settingsDefaultCurrency": "العملة الافتراضية",
+  "@settingsDefaultCurrency": {
+    "description": "إعداد العملة الافتراضية"
+  },
+  "settingsStandardHours": "ساعات العمل اليومية",
+  "@settingsStandardHours": {
+    "description": "إعداد ساعات العمل اليومية"
+  },
+  "settingsWorkingDays": "أيام العمل الشهرية",
+  "@settingsWorkingDays": {
+    "description": "إعداد أيام العمل الشهرية"
+  },
+  "settingsArchive": "السجلات المؤرشفة",
+  "@settingsArchive": {
+    "description": "قسم إدارة السجلات المؤرشفة"
+  },
+  "settingsArchiveDescription": "عرض وإدارة السجلات المؤرشفة",
+  "@settingsArchiveDescription": {
+    "description": "وصف إدارة السجلات المؤرشفة"
+  },
+  "settingsBackup": "النسخ الاحتياطي",
+  "@settingsBackup": {
+    "description": "قسم النسخ الاحتياطي"
+  },
+  "settingsExportBackup": "تصدير نسخة احتياطية",
+  "@settingsExportBackup": {
+    "description": "زر تصدير نسخة احتياطية"
+  },
+  "settingsImportBackup": "استيراد نسخة احتياطية",
+  "@settingsImportBackup": {
+    "description": "زر استيراد نسخة احتياطية"
+  },
+  "settingsBackupPassword": "كلمة مرور النسخ الاحتياطي",
+  "@settingsBackupPassword": {
+    "description": "تسمية كلمة مرور النسخ الاحتياطي"
+  },
+  "settingsBackupConfirmPassword": "تأكيد كلمة مرور النسخ الاحتياطي",
+  "@settingsBackupConfirmPassword": {
+    "description": "تسمية تأكيد كلمة المرور"
+  },
+  "profileWageTitle": "إعدادات الأجر",
+  "@profileWageTitle": {
+    "description": "عنوان قسم إعدادات الأجر"
+  },
+  "profileWageType": "نوع الأجر",
+  "@profileWageType": {
+    "description": "اختيار نوع الأجر"
+  },
+  "profileWageAmount": "قيمة الأجر",
+  "@profileWageAmount": {
+    "description": "تسمية قيمة الأجر"
+  },
+  "profileCurrency": "العملة",
+  "@profileCurrency": {
+    "description": "اختيار العملة"
+  },
+  "profileJoinDate": "تاريخ الالتحاق",
+  "@profileJoinDate": {
+    "description": "تسمية تاريخ الالتحاق"
+  },
+  "profileFridayPaid": "احتساب الجمعة كيوم عمل",
+  "@profileFridayPaid": {
+    "description": "تفعيل احتساب يوم الجمعة"
+  },
+  "profileOvertimeEnabled": "تفعيل الساعات الإضافية",
+  "@profileOvertimeEnabled": {
+    "description": "تفعيل الساعات الإضافية"
+  },
+  "profileOvertimeRate": "نسبة الساعات الإضافية (%)",
+  "@profileOvertimeRate": {
+    "description": "تسمية نسبة الساعات الإضافية"
+  },
+  "profilePaidVacation": "إجازة مدفوعة",
+  "@profilePaidVacation": {
+    "description": "تفعيل الإجازة المدفوعة"
+  },
+  "profilePaidSick": "إجازة مرضية مدفوعة",
+  "@profilePaidSick": {
+    "description": "تفعيل الإجازة المرضية المدفوعة"
+  },
+  "profileWageHistory": "سجل الأجور",
+  "@profileWageHistory": {
+    "description": "عنوان سجل الأجور"
+  },
+  "profileEditTitle": "تعديل الملف",
+  "@profileEditTitle": {
+    "description": "عنوان شاشة تعديل الملف"
+  },
+  "profileEditSuccess": "تم تحديث الملف",
+  "@profileEditSuccess": {
+    "description": "رسالة نجاح تحديث الملف"
+  },
+  "profileEditFailed": "تعذر تحديث الملف",
+  "@profileEditFailed": {
+    "description": "رسالة فشل تحديث الملف"
+  },
+  "transactionAddTitle": "إضافة معاملة",
+  "@transactionAddTitle": {
+    "description": "عنوان إضافة معاملة"
+  },
+  "transactionEditTitle": "تعديل معاملة",
+  "@transactionEditTitle": {
+    "description": "عنوان تعديل معاملة"
+  },
+  "transactionType": "النوع",
+  "@transactionType": {
+    "description": "تسمية نوع المعاملة"
+  },
+  "transactionAmount": "المبلغ",
+  "@transactionAmount": {
+    "description": "تسمية المبلغ"
+  },
+  "transactionDate": "التاريخ",
+  "@transactionDate": {
+    "description": "تسمية التاريخ"
+  },
+  "transactionNotes": "ملاحظات",
+  "@transactionNotes": {
+    "description": "تسمية الملاحظات"
+  },
+  "transactionLinkWorkDay": "مرتبط بيوم عمل",
+  "@transactionLinkWorkDay": {
+    "description": "تسمية الربط بيوم عمل"
+  },
+  "transactionAddSuccess": "تمت إضافة المعاملة",
+  "@transactionAddSuccess": {
+    "description": "رسالة نجاح إضافة المعاملة"
+  },
+  "transactionUpdateSuccess": "تم تحديث المعاملة",
+  "@transactionUpdateSuccess": {
+    "description": "رسالة نجاح تحديث المعاملة"
+  },
+  "transactionAddFailed": "تعذر إضافة المعاملة",
+  "@transactionAddFailed": {
+    "description": "رسالة فشل إضافة المعاملة"
+  },
+  "transactionDeleteConfirm": "حذف هذه المعاملة؟",
+  "@transactionDeleteConfirm": {
+    "description": "رسالة تأكيد حذف المعاملة"
+  },
+  "reportsTitle": "التقارير",
+  "@reportsTitle": {
+    "description": "عنوان شاشة التقارير"
+  },
+  "reportsType": "نوع التقرير",
+  "@reportsType": {
+    "description": "اختيار نوع التقرير"
+  },
+  "reportsPeriod": "الفترة",
+  "@reportsPeriod": {
+    "description": "اختيار الفترة"
+  },
+  "reportsGenerate": "إنشاء التقرير",
+  "@reportsGenerate": {
+    "description": "زر إنشاء التقرير"
+  },
+  "reportsExportPdf": "تصدير PDF",
+  "@reportsExportPdf": {
+    "description": "زر تصدير PDF"
+  },
+  "reportsExportExcel": "تصدير Excel",
+  "@reportsExportExcel": {
+    "description": "زر تصدير Excel"
+  },
+  "reportsNoData": "لا توجد بيانات للفترة المحددة",
+  "@reportsNoData": {
+    "description": "رسالة عدم وجود بيانات للتقرير"
+  },
+  "archiveTitle": "السجلات المؤرشفة",
+  "@archiveTitle": {
+    "description": "عنوان شاشة الأرشيف"
+  },
+  "archiveRestore": "استعادة",
+  "@archiveRestore": {
+    "description": "زر استعادة السجل"
+  },
+  "archivePermanentDelete": "حذف نهائي",
+  "@archivePermanentDelete": {
+    "description": "زر الحذف النهائي"
+  },
+  "archiveRestoreSuccess": "تمت استعادة السجل",
+  "@archiveRestoreSuccess": {
+    "description": "رسالة نجاح استعادة السجل"
+  },
+  "archiveDeleteSuccess": "تم حذف السجل نهائيًا",
+  "@archiveDeleteSuccess": {
+    "description": "رسالة نجاح الحذف النهائي"
+  },
+  "archiveConfirmPermanentDelete": "حذف هذا السجل نهائيًا؟ لا يمكن التراجع عن هذا.",
+  "@archiveConfirmPermanentDelete": {
+    "description": "تأكيد الحذف النهائي"
+  },
+  "backupExportSuccess": "تم تصدير النسخة الاحتياطية",
+  "@backupExportSuccess": {
+    "description": "رسالة نجاح التصدير"
+  },
+  "backupExportFailed": "تعذر تصدير النسخة الاحتياطية",
+  "@backupExportFailed": {
+    "description": "رسالة فشل التصدير"
+  },
+  "backupImportSuccess": "تمت استعادة النسخة الاحتياطية",
+  "@backupImportSuccess": {
+    "description": "رسالة نجاح الاستعادة"
+  },
+  "backupImportFailed": "تعذر استعادة النسخة الاحتياطية",
+  "@backupImportFailed": {
+    "description": "رسالة فشل الاستعادة"
+  },
+  "backupPasswordMismatch": "كلمتا المرور غير متطابقتين",
+  "@backupPasswordMismatch": {
+    "description": "خطأ عدم تطابق كلمات المرور"
+  },
+  "backupCorruptAttachment": "بعض المرفقات لم يتم التحقق منها",
+  "@backupCorruptAttachment": {
+    "description": "تحذير بشأن المرفقات"
+  },
+  "confirmLabel": "تأكيد",
+  "@confirmLabel": {
+    "description": "زر التأكيد"
+  },
+  "deleteLabel": "حذف",
+  "@deleteLabel": {
+    "description": "زر الحذف"
+  },
+  "moreTabTitle": "المزيد",
+  "@moreTabTitle": {
+    "description": "عنوان تبويب المزيد"
+  },
+  "moreSettingsSubtitle": "اللغة، المظهر، الأمان والإعدادات الافتراضية",
+  "@moreSettingsSubtitle": {
+    "description": "وصف خيار الإعدادات"
+  },
+  "moreReportsSubtitle": "إنشاء وتصدير التقارير",
+  "@moreReportsSubtitle": {
+    "description": "وصف خيار التقارير"
+  },
+  "moreArchiveSubtitle": "عرض واستعادة السجلات المؤرشفة",
+  "@moreArchiveSubtitle": {
+    "description": "وصف خيار الأرشيف"
+  },
+  "moreSwitchProfile": "تبديل الملف الشخصي",
+  "@moreSwitchProfile": {
+    "description": "خيار تبديل الملف الشخصي"
+  },
+  "moreCreateProfileSubtitle": "إضافة ملف شخصي جديد لعامل",
+  "@moreCreateProfileSubtitle": {
+    "description": "وصف خيار إنشاء ملف شخصي"
+  }
+}

@@ -1,0 +1,817 @@
+{
+  "@@locale": "en",
+  "appName": "WorkLedger",
+  "@appName": {
+    "description": "Application name"
+  },
+  "appTitle": "WorkLedger",
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "ledgerTitle": "Ledger",
+  "@ledgerTitle": {
+    "description": "Ledger screen title"
+  },
+  "ledgerEmpty": "No transactions yet",
+  "@ledgerEmpty": {
+    "description": "Empty ledger message"
+  },
+  "ledgerNoProfile": "No active profile",
+  "@ledgerNoProfile": {
+    "description": "No active profile message"
+  },
+  "ledgerLoadError": "Unable to load ledger",
+  "@ledgerLoadError": {
+    "description": "Ledger load error message"
+  },
+  "ledgerSummaryTitle": "Totals",
+  "@ledgerSummaryTitle": {
+    "description": "Ledger summary section title"
+  },
+  "ledgerEarnings": "Earnings",
+  "@ledgerEarnings": {
+    "description": "Ledger earnings label"
+  },
+  "ledgerDeductions": "Deductions",
+  "@ledgerDeductions": {
+    "description": "Ledger deductions label"
+  },
+  "ledgerNetBalance": "Net balance",
+  "@ledgerNetBalance": {
+    "description": "Ledger net balance label"
+  },
+  "ledgerRunningBalance": "Running balance",
+  "@ledgerRunningBalance": {
+    "description": "Ledger running balance label"
+  },
+  "ledgerDebtAlertTitle": "Debt alert",
+  "@ledgerDebtAlertTitle": {
+    "description": "Ledger debt alert title"
+  },
+  "ledgerDebtAlertMessage": "Net balance is negative in:",
+  "@ledgerDebtAlertMessage": {
+    "description": "Ledger debt alert message"
+  },
+  "dashboardTitle": "Dashboard",
+  "@dashboardTitle": {
+    "description": "Dashboard screen title"
+  },
+  "dashboardMonthLabel": "This month",
+  "@dashboardMonthLabel": {
+    "description": "Dashboard current month label"
+  },
+  "dashboardTotalHours": "Total hours",
+  "@dashboardTotalHours": {
+    "description": "Dashboard total hours label"
+  },
+  "dashboardOvertimeHours": "Overtime hours",
+  "@dashboardOvertimeHours": {
+    "description": "Dashboard overtime hours label"
+  },
+  "dashboardEarningsTrendTitle": "Earnings trend",
+  "@dashboardEarningsTrendTitle": {
+    "description": "Dashboard earnings trend section title"
+  },
+  "dashboardAttendanceBreakdownTitle": "Attendance breakdown",
+  "@dashboardAttendanceBreakdownTitle": {
+    "description": "Dashboard attendance breakdown section title"
+  },
+  "dashboardExpenseBreakdownTitle": "Expense categories",
+  "@dashboardExpenseBreakdownTitle": {
+    "description": "Dashboard expense breakdown section title"
+  },
+  "dashboardRecentTransactionsTitle": "Recent transactions",
+  "@dashboardRecentTransactionsTitle": {
+    "description": "Dashboard recent transactions section title"
+  },
+  "dashboardNoRecentTransactions": "No transactions in the last 7 days",
+  "@dashboardNoRecentTransactions": {
+    "description": "Dashboard recent transactions empty message"
+  },
+  "dashboardNoData": "No data yet",
+  "@dashboardNoData": {
+    "description": "Dashboard empty chart message"
+  },
+  "dashboardLoadError": "Unable to load dashboard",
+  "@dashboardLoadError": {
+    "description": "Dashboard load error message"
+  },
+  "dashboardNoProfile": "No active profile",
+  "@dashboardNoProfile": {
+    "description": "Dashboard no profile message"
+  },
+  "dashboardMissingEntriesTitle": "Missing entries",
+  "@dashboardMissingEntriesTitle": {
+    "description": "Dashboard missing entries title"
+  },
+  "dashboardMissingEntriesMessage": "No attendance logged for the last 2 days",
+  "@dashboardMissingEntriesMessage": {
+    "description": "Dashboard missing entries message"
+  },
+  "attendanceTypeFullTime": "Full time",
+  "@attendanceTypeFullTime": {
+    "description": "Attendance type label for full time"
+  },
+  "attendanceTypeHalfDay": "Half day",
+  "@attendanceTypeHalfDay": {
+    "description": "Attendance type label for half day"
+  },
+  "attendanceTypeFreelance": "Freelance",
+  "@attendanceTypeFreelance": {
+    "description": "Attendance type label for freelance"
+  },
+  "attendanceTypeField": "Field",
+  "@attendanceTypeField": {
+    "description": "Attendance type label for field"
+  },
+  "attendanceTypeVacation": "Vacation",
+  "@attendanceTypeVacation": {
+    "description": "Attendance type label for vacation"
+  },
+  "attendanceTypeSick": "Sick",
+  "@attendanceTypeSick": {
+    "description": "Attendance type label for sick"
+  },
+  "attendanceTypeAbsent": "Absent",
+  "@attendanceTypeAbsent": {
+    "description": "Attendance type label for absent"
+  },
+  "transactionTypeSalary": "Salary",
+  "@transactionTypeSalary": {
+    "description": "Transaction type label for salary"
+  },
+  "transactionTypeAdvance": "Advance",
+  "@transactionTypeAdvance": {
+    "description": "Transaction type label for advance"
+  },
+  "transactionTypeBonus": "Bonus",
+  "@transactionTypeBonus": {
+    "description": "Transaction type label for bonus"
+  },
+  "transactionTypeTransport": "Transport",
+  "@transactionTypeTransport": {
+    "description": "Transaction type label for transport"
+  },
+  "transactionTypeDeduction": "Deduction",
+  "@transactionTypeDeduction": {
+    "description": "Transaction type label for deduction"
+  },
+  "transactionTypeCustom": "Custom",
+  "@transactionTypeCustom": {
+    "description": "Transaction type label for custom"
+  },
+  "notificationChannelRemindersName": "Reminders",
+  "@notificationChannelRemindersName": {
+    "description": "Notification channel name for reminders"
+  },
+  "notificationChannelRemindersDescription": "Attendance and finance reminders",
+  "@notificationChannelRemindersDescription": {
+    "description": "Notification channel description for reminders"
+  },
+  "notificationAttendanceTitle": "Attendance reminder",
+  "@notificationAttendanceTitle": {
+    "description": "Notification title for attendance reminder"
+  },
+  "notificationAttendanceBody": "Add today's attendance.",
+  "@notificationAttendanceBody": {
+    "description": "Notification body for attendance reminder"
+  },
+  "notificationSalaryTitle": "Salary reminder",
+  "@notificationSalaryTitle": {
+    "description": "Notification title for salary reminder"
+  },
+  "notificationSalaryBody": "Record this month's salary payment.",
+  "@notificationSalaryBody": {
+    "description": "Notification body for salary reminder"
+  },
+  "notificationDebtTitle": "Debt alert",
+  "@notificationDebtTitle": {
+    "description": "Notification title for debt alert"
+  },
+  "notificationDebtBody": "Net balance is negative this month.",
+  "@notificationDebtBody": {
+    "description": "Notification body for debt alert"
+  },
+  "notificationMissingEntriesTitle": "Missing attendance",
+  "@notificationMissingEntriesTitle": {
+    "description": "Notification title for missing attendance"
+  },
+  "notificationMissingEntriesBody": "No attendance logged for the last 2 days.",
+  "@notificationMissingEntriesBody": {
+    "description": "Notification body for missing attendance"
+  },
+  "notificationActionAddAttendance": "Add Today's Attendance",
+  "@notificationActionAddAttendance": {
+    "description": "Notification action label for quick attendance"
+  },
+  "quickAddAttendanceTitle": "Today's attendance",
+  "@quickAddAttendanceTitle": {
+    "description": "Title for the quick attendance screen"
+  },
+  "quickAddAttendanceSubtitle": "Select the attendance type.",
+  "@quickAddAttendanceSubtitle": {
+    "description": "Subtitle for the quick attendance screen"
+  },
+  "quickAddAttendanceNoProfile": "No active profile",
+  "@quickAddAttendanceNoProfile": {
+    "description": "Message when there is no active profile"
+  },
+  "quickAddAttendanceSaved": "Attendance added for today",
+  "@quickAddAttendanceSaved": {
+    "description": "Message when quick attendance is saved"
+  },
+  "quickAddAttendanceAlreadyExists": "Attendance already logged for today",
+  "@quickAddAttendanceAlreadyExists": {
+    "description": "Message when attendance already exists"
+  },
+  "quickAddAttendanceLoadError": "Unable to load attendance",
+  "@quickAddAttendanceLoadError": {
+    "description": "Message when quick attendance screen fails to load"
+  },
+  "quickAddAttendanceActionFailed": "Unable to add attendance",
+  "@quickAddAttendanceActionFailed": {
+    "description": "Message when quick attendance action fails"
+  },
+  "masterPinSetupTitle": "Set master PIN",
+  "@masterPinSetupTitle": {
+    "description": "Title for master PIN setup"
+  },
+  "masterPinSetupSubtitle": "Create a master PIN to unlock profiles.",
+  "@masterPinSetupSubtitle": {
+    "description": "Subtitle for master PIN setup"
+  },
+  "masterPinUnlockTitle": "Unlock",
+  "@masterPinUnlockTitle": {
+    "description": "Title for master PIN unlock"
+  },
+  "masterPinUnlockSubtitle": "Enter the master PIN to continue.",
+  "@masterPinUnlockSubtitle": {
+    "description": "Subtitle for master PIN unlock"
+  },
+  "pinLabel": "PIN",
+  "@pinLabel": {
+    "description": "Label for PIN input"
+  },
+  "pinConfirmLabel": "Confirm PIN",
+  "@pinConfirmLabel": {
+    "description": "Label for PIN confirmation"
+  },
+  "pinInvalid": "PIN must be 4-6 digits",
+  "@pinInvalid": {
+    "description": "Validation error for invalid PIN"
+  },
+  "pinMismatch": "PINs do not match",
+  "@pinMismatch": {
+    "description": "Validation error when PINs do not match"
+  },
+  "pinLocked": "PIN locked. Try again later.",
+  "@pinLocked": {
+    "description": "Message shown when PIN is locked"
+  },
+  "pinLockedWithTime": "PIN locked. Try again in {seconds}s.",
+  "@pinLockedWithTime": {
+    "description": "Message shown when PIN is locked with remaining time",
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "pinVerifyFailed": "Unable to verify PIN",
+  "@pinVerifyFailed": {
+    "description": "Message shown when PIN verification fails"
+  },
+  "pinSaveFailed": "Unable to save PIN",
+  "@pinSaveFailed": {
+    "description": "Message shown when saving PIN fails"
+  },
+  "masterPinSaved": "Master PIN saved",
+  "@masterPinSaved": {
+    "description": "Message shown after saving master PIN"
+  },
+  "continueLabel": "Continue",
+  "@continueLabel": {
+    "description": "Label for continue button"
+  },
+  "unlockLabel": "Unlock",
+  "@unlockLabel": {
+    "description": "Label for unlock button"
+  },
+  "profileListTitle": "Profiles",
+  "@profileListTitle": {
+    "description": "Title for profile list screen"
+  },
+  "profileListEmpty": "No profiles yet",
+  "@profileListEmpty": {
+    "description": "Empty state for profile list"
+  },
+  "profileListLoadError": "Unable to load profiles",
+  "@profileListLoadError": {
+    "description": "Error message for profile list"
+  },
+  "profileActiveLabel": "Active",
+  "@profileActiveLabel": {
+    "description": "Label for active profile"
+  },
+  "profileCreateTitle": "Create profile",
+  "@profileCreateTitle": {
+    "description": "Title for profile create screen"
+  },
+  "profileCreateAction": "Create profile",
+  "@profileCreateAction": {
+    "description": "Label for profile create action"
+  },
+  "profileNameLabel": "Full name",
+  "@profileNameLabel": {
+    "description": "Label for profile name"
+  },
+  "profileNameInvalid": "Name is required",
+  "@profileNameInvalid": {
+    "description": "Validation error for profile name"
+  },
+  "profilePinLabel": "Profile PIN",
+  "@profilePinLabel": {
+    "description": "Label for profile PIN"
+  },
+  "profilePinConfirmLabel": "Confirm profile PIN",
+  "@profilePinConfirmLabel": {
+    "description": "Label for profile PIN confirmation"
+  },
+  "profileBiometricLabel": "Enable biometric",
+  "@profileBiometricLabel": {
+    "description": "Label for biometric toggle"
+  },
+  "profileCreateSuccess": "Profile created",
+  "@profileCreateSuccess": {
+    "description": "Message shown after creating profile"
+  },
+  "profileCreateFailed": "Unable to create profile",
+  "@profileCreateFailed": {
+    "description": "Message shown when creating profile fails"
+  },
+  "biometricNotSupported": "Biometric authentication is not supported",
+  "@biometricNotSupported": {
+    "description": "Message when device lacks biometric support"
+  },
+  "biometricNotEnrolled": "No biometrics enrolled",
+  "@biometricNotEnrolled": {
+    "description": "Message when no biometrics are enrolled"
+  },
+  "biometricAuthFailed": "Biometric authentication failed",
+  "@biometricAuthFailed": {
+    "description": "Message when biometric auth fails"
+  },
+  "biometricPromptReason": "Confirm to enable biometric unlock.",
+  "@biometricPromptReason": {
+    "description": "Reason shown in biometric prompt"
+  },
+  "attendanceCalendarTitle": "Attendance",
+  "@attendanceCalendarTitle": {
+    "description": "Title for attendance calendar"
+  },
+  "attendanceNoProfile": "No active profile",
+  "@attendanceNoProfile": {
+    "description": "Message when no active profile exists"
+  },
+  "attendanceLoadError": "Unable to load attendance",
+  "@attendanceLoadError": {
+    "description": "Error message when attendance fails to load"
+  },
+  "previousMonthLabel": "Previous month",
+  "@previousMonthLabel": {
+    "description": "Tooltip for previous month button"
+  },
+  "nextMonthLabel": "Next month",
+  "@nextMonthLabel": {
+    "description": "Tooltip for next month button"
+  },
+  "attendanceDayTitle": "Day details",
+  "@attendanceDayTitle": {
+    "description": "Title for attendance day screen"
+  },
+  "attendanceTypeLabel": "Attendance type",
+  "@attendanceTypeLabel": {
+    "description": "Label for attendance type section"
+  },
+  "attendanceNotesLabel": "Notes",
+  "@attendanceNotesLabel": {
+    "description": "Label for attendance notes"
+  },
+  "attendanceNotesSave": "Save notes",
+  "@attendanceNotesSave": {
+    "description": "Button label to save notes"
+  },
+  "attendanceNotesSaved": "Notes saved",
+  "@attendanceNotesSaved": {
+    "description": "Message shown when notes are saved"
+  },
+  "attendanceNotesSaveFailed": "Unable to save notes",
+  "@attendanceNotesSaveFailed": {
+    "description": "Message shown when notes save fails"
+  },
+  "attendanceSelectTypeFirst": "Select attendance type first",
+  "@attendanceSelectTypeFirst": {
+    "description": "Message when attendance type must be selected"
+  },
+  "attendanceShiftsTitle": "Shifts",
+  "@attendanceShiftsTitle": {
+    "description": "Title for shifts section"
+  },
+  "attendanceAddShift": "Add shift",
+  "@attendanceAddShift": {
+    "description": "Button label to add shift"
+  },
+  "attendanceNoShifts": "No shifts yet",
+  "@attendanceNoShifts": {
+    "description": "Message when there are no shifts"
+  },
+  "attendanceShiftLoadError": "Unable to load shifts",
+  "@attendanceShiftLoadError": {
+    "description": "Message when shifts fail to load"
+  },
+  "attendanceSaveFailed": "Unable to save attendance",
+  "@attendanceSaveFailed": {
+    "description": "Message when attendance save fails"
+  },
+  "attendanceShiftLimitReached": "Maximum shifts reached",
+  "@attendanceShiftLimitReached": {
+    "description": "Message when shift limit is reached"
+  },
+  "attendanceShiftStart": "Shift start",
+  "@attendanceShiftStart": {
+    "description": "Label for shift start time picker"
+  },
+  "attendanceShiftEnd": "Shift end",
+  "@attendanceShiftEnd": {
+    "description": "Label for shift end time picker"
+  },
+  "attendanceShiftBreak": "Break",
+  "@attendanceShiftBreak": {
+    "description": "Label for break minutes dialog"
+  },
+  "attendanceShiftBreakMinutesLabel": "Unpaid break minutes",
+  "@attendanceShiftBreakMinutesLabel": {
+    "description": "Label for unpaid break minutes input"
+  },
+  "attendanceBreakPaidLabel": "Paid lunch break",
+  "@attendanceBreakPaidLabel": {
+    "description": "Label for paid lunch break toggle"
+  },
+  "attendanceBreakPaidHint": "Paid breaks count toward hours",
+  "@attendanceBreakPaidHint": {
+    "description": "Hint explaining paid breaks"
+  },
+  "attendanceShiftAdded": "Shift added",
+  "@attendanceShiftAdded": {
+    "description": "Message when shift is added"
+  },
+  "attendanceShiftAddFailed": "Unable to add shift",
+  "@attendanceShiftAddFailed": {
+    "description": "Message when shift add fails"
+  },
+  "attendanceShiftDelete": "Delete shift",
+  "@attendanceShiftDelete": {
+    "description": "Tooltip for deleting a shift"
+  },
+  "attendanceShiftDeleteFailed": "Unable to delete shift",
+  "@attendanceShiftDeleteFailed": {
+    "description": "Message when shift delete fails"
+  },
+  "attendanceShiftBreakValue": "Unpaid break: {minutes} min",
+  "@attendanceShiftBreakValue": {
+    "description": "Unpaid break minutes label",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "cancelLabel": "Cancel",
+  "@cancelLabel": {
+    "description": "Label for cancel buttons"
+  },
+  "saveLabel": "Save",
+  "@saveLabel": {
+    "description": "Label for save buttons"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "Title for settings screen"
+  },
+  "settingsLanguage": "Language",
+  "@settingsLanguage": {
+    "description": "Settings language section"
+  },
+  "settingsLanguageArabic": "Arabic",
+  "@settingsLanguageArabic": {
+    "description": "Arabic language option"
+  },
+  "settingsLanguageEnglish": "English",
+  "@settingsLanguageEnglish": {
+    "description": "English language option"
+  },
+  "settingsTheme": "Theme",
+  "@settingsTheme": {
+    "description": "Settings theme section"
+  },
+  "settingsThemeLight": "Light",
+  "@settingsThemeLight": {
+    "description": "Light theme option"
+  },
+  "settingsThemeDark": "Dark",
+  "@settingsThemeDark": {
+    "description": "Dark theme option"
+  },
+  "settingsThemeSystem": "System",
+  "@settingsThemeSystem": {
+    "description": "System default theme option"
+  },
+  "settingsSecurity": "Security",
+  "@settingsSecurity": {
+    "description": "Settings security section"
+  },
+  "settingsChangePin": "Change PIN",
+  "@settingsChangePin": {
+    "description": "Button to change PIN"
+  },
+  "settingsBiometric": "Biometric unlock",
+  "@settingsBiometric": {
+    "description": "Toggle for biometric unlock"
+  },
+  "settingsAutoLock": "Auto-lock timer (minutes)",
+  "@settingsAutoLock": {
+    "description": "Auto-lock timer setting"
+  },
+  "settingsNotifications": "Notifications",
+  "@settingsNotifications": {
+    "description": "Settings notifications section"
+  },
+  "settingsAttendanceReminder": "Attendance reminder",
+  "@settingsAttendanceReminder": {
+    "description": "Toggle for attendance reminder"
+  },
+  "settingsSalaryReminder": "Salary reminder",
+  "@settingsSalaryReminder": {
+    "description": "Toggle for salary reminder"
+  },
+  "settingsDebtAlert": "Debt alert",
+  "@settingsDebtAlert": {
+    "description": "Toggle for debt alert"
+  },
+  "settingsMissingEntriesAlert": "Missing entries alert",
+  "@settingsMissingEntriesAlert": {
+    "description": "Toggle for missing entries alert"
+  },
+  "settingsDefaults": "Defaults",
+  "@settingsDefaults": {
+    "description": "Settings default values section"
+  },
+  "settingsDefaultCurrency": "Default currency",
+  "@settingsDefaultCurrency": {
+    "description": "Default currency setting"
+  },
+  "settingsStandardHours": "Standard hours per day",
+  "@settingsStandardHours": {
+    "description": "Standard hours per day setting"
+  },
+  "settingsWorkingDays": "Working days per month",
+  "@settingsWorkingDays": {
+    "description": "Working days per month setting"
+  },
+  "settingsArchive": "Archived records",
+  "@settingsArchive": {
+    "description": "Settings archive management section"
+  },
+  "settingsArchiveDescription": "View and manage archived records",
+  "@settingsArchiveDescription": {
+    "description": "Description for archive management"
+  },
+  "settingsBackup": "Backup",
+  "@settingsBackup": {
+    "description": "Settings backup section"
+  },
+  "settingsExportBackup": "Export backup",
+  "@settingsExportBackup": {
+    "description": "Button to export backup"
+  },
+  "settingsImportBackup": "Import backup",
+  "@settingsImportBackup": {
+    "description": "Button to import backup"
+  },
+  "settingsBackupPassword": "Backup password",
+  "@settingsBackupPassword": {
+    "description": "Label for backup password"
+  },
+  "settingsBackupConfirmPassword": "Confirm backup password",
+  "@settingsBackupConfirmPassword": {
+    "description": "Label for backup password confirmation"
+  },
+  "profileWageTitle": "Wage settings",
+  "@profileWageTitle": {
+    "description": "Title for wage settings section"
+  },
+  "profileWageType": "Wage type",
+  "@profileWageType": {
+    "description": "Label for wage type selection"
+  },
+  "profileWageAmount": "Wage amount",
+  "@profileWageAmount": {
+    "description": "Label for wage amount"
+  },
+  "profileCurrency": "Currency",
+  "@profileCurrency": {
+    "description": "Label for currency selection"
+  },
+  "profileJoinDate": "Join date",
+  "@profileJoinDate": {
+    "description": "Label for join date"
+  },
+  "profileFridayPaid": "Count Friday as work day",
+  "@profileFridayPaid": {
+    "description": "Toggle for Friday paid"
+  },
+  "profileOvertimeEnabled": "Enable overtime",
+  "@profileOvertimeEnabled": {
+    "description": "Toggle for overtime"
+  },
+  "profileOvertimeRate": "Overtime rate (%)",
+  "@profileOvertimeRate": {
+    "description": "Label for overtime rate"
+  },
+  "profilePaidVacation": "Paid vacation",
+  "@profilePaidVacation": {
+    "description": "Toggle for paid vacation"
+  },
+  "profilePaidSick": "Paid sick leave",
+  "@profilePaidSick": {
+    "description": "Toggle for paid sick leave"
+  },
+  "profileWageHistory": "Wage history",
+  "@profileWageHistory": {
+    "description": "Title for wage history section"
+  },
+  "profileEditTitle": "Edit profile",
+  "@profileEditTitle": {
+    "description": "Title for profile edit screen"
+  },
+  "profileEditSuccess": "Profile updated",
+  "@profileEditSuccess": {
+    "description": "Message after updating profile"
+  },
+  "profileEditFailed": "Unable to update profile",
+  "@profileEditFailed": {
+    "description": "Message when profile update fails"
+  },
+  "transactionAddTitle": "Add transaction",
+  "@transactionAddTitle": {
+    "description": "Title for add transaction screen"
+  },
+  "transactionEditTitle": "Edit transaction",
+  "@transactionEditTitle": {
+    "description": "Title for edit transaction screen"
+  },
+  "transactionType": "Type",
+  "@transactionType": {
+    "description": "Label for transaction type"
+  },
+  "transactionAmount": "Amount",
+  "@transactionAmount": {
+    "description": "Label for transaction amount"
+  },
+  "transactionDate": "Date",
+  "@transactionDate": {
+    "description": "Label for transaction date"
+  },
+  "transactionNotes": "Notes",
+  "@transactionNotes": {
+    "description": "Label for transaction notes"
+  },
+  "transactionLinkWorkDay": "Linked to work day",
+  "@transactionLinkWorkDay": {
+    "description": "Label for linked work day"
+  },
+  "transactionAddSuccess": "Transaction added",
+  "@transactionAddSuccess": {
+    "description": "Message after adding transaction"
+  },
+  "transactionUpdateSuccess": "Transaction updated",
+  "@transactionUpdateSuccess": {
+    "description": "Message after updating transaction"
+  },
+  "transactionAddFailed": "Unable to add transaction",
+  "@transactionAddFailed": {
+    "description": "Message when transaction add fails"
+  },
+  "transactionDeleteConfirm": "Delete this transaction?",
+  "@transactionDeleteConfirm": {
+    "description": "Confirmation message for transaction delete"
+  },
+  "reportsTitle": "Reports",
+  "@reportsTitle": {
+    "description": "Title for reports screen"
+  },
+  "reportsType": "Report type",
+  "@reportsType": {
+    "description": "Label for report type selection"
+  },
+  "reportsPeriod": "Period",
+  "@reportsPeriod": {
+    "description": "Label for period selection"
+  },
+  "reportsGenerate": "Generate report",
+  "@reportsGenerate": {
+    "description": "Button to generate report"
+  },
+  "reportsExportPdf": "Export PDF",
+  "@reportsExportPdf": {
+    "description": "Button to export PDF"
+  },
+  "reportsExportExcel": "Export Excel",
+  "@reportsExportExcel": {
+    "description": "Button to export Excel"
+  },
+  "reportsNoData": "No data for selected period",
+  "@reportsNoData": {
+    "description": "Message when report has no data"
+  },
+  "archiveTitle": "Archived records",
+  "@archiveTitle": {
+    "description": "Title for archive screen"
+  },
+  "archiveRestore": "Restore",
+  "@archiveRestore": {
+    "description": "Button to restore archived record"
+  },
+  "archivePermanentDelete": "Delete permanently",
+  "@archivePermanentDelete": {
+    "description": "Button to permanently delete"
+  },
+  "archiveRestoreSuccess": "Record restored",
+  "@archiveRestoreSuccess": {
+    "description": "Message after restoring record"
+  },
+  "archiveDeleteSuccess": "Record permanently deleted",
+  "@archiveDeleteSuccess": {
+    "description": "Message after permanent delete"
+  },
+  "archiveConfirmPermanentDelete": "Permanently delete this record? This cannot be undone.",
+  "@archiveConfirmPermanentDelete": {
+    "description": "Confirmation for permanent delete"
+  },
+  "backupExportSuccess": "Backup exported",
+  "@backupExportSuccess": {
+    "description": "Message after successful export"
+  },
+  "backupExportFailed": "Unable to export backup",
+  "@backupExportFailed": {
+    "description": "Message when backup export fails"
+  },
+  "backupImportSuccess": "Backup restored",
+  "@backupImportSuccess": {
+    "description": "Message after successful restore"
+  },
+  "backupImportFailed": "Unable to restore backup",
+  "@backupImportFailed": {
+    "description": "Message when backup restore fails"
+  },
+  "backupPasswordMismatch": "Passwords do not match",
+  "@backupPasswordMismatch": {
+    "description": "Error when passwords don't match"
+  },
+  "backupCorruptAttachment": "Some attachments could not be verified",
+  "@backupCorruptAttachment": {
+    "description": "Warning about corrupt attachments"
+  },
+  "confirmLabel": "Confirm",
+  "@confirmLabel": {
+    "description": "Label for confirm buttons"
+  },
+  "deleteLabel": "Delete",
+  "@deleteLabel": {
+    "description": "Label for delete buttons"
+  },
+  "moreTabTitle": "More",
+  "@moreTabTitle": {
+    "description": "More tab title"
+  },
+  "moreSettingsSubtitle": "Language, theme, security & defaults",
+  "@moreSettingsSubtitle": {
+    "description": "Settings option subtitle"
+  },
+  "moreReportsSubtitle": "Generate and export reports",
+  "@moreReportsSubtitle": {
+    "description": "Reports option subtitle"
+  },
+  "moreArchiveSubtitle": "View and restore archived records",
+  "@moreArchiveSubtitle": {
+    "description": "Archive option subtitle"
+  },
+  "moreSwitchProfile": "Switch profile",
+  "@moreSwitchProfile": {
+    "description": "Switch profile option label"
+  },
+  "moreCreateProfileSubtitle": "Add a new worker profile",
+  "@moreCreateProfileSubtitle": {
+    "description": "Create profile option subtitle"
+  }
+}
